@@ -73,7 +73,7 @@ The command line wraps the same calls. Exit codes: 0 complete, 1 not yet complet
 Python 3.11 or later, standard library only.
 
 ```bash
-git clone https://github.com/wetware-hq/forms.git
+git clone https://github.com/wetwareorg/forms.git
 cd forms
 python3 forms.py build   examples/physio_falls_risk.toml
 python3 forms.py open    examples/physio_falls_risk.toml log.jsonl SYNTH-EP-1 --synthetic true --ts 1936-05-02T08:59

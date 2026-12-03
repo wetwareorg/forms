@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Archived clinical-questionnaire prototype; core verification lives in [`wetwareorg/janeway`](https://github.com/wetwareorg/janeway) and [`wetwareorg/procedure`](https://github.com/wetwareorg/procedure).
+
 # forms
 
 forms - a checkpoint for clinical questionnaires: strict yes/no questions, filled in by patients, clinicians and their assistants, kept as an append-only log that any agent can replay and check.
